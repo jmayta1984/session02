@@ -8,5 +8,7 @@ public class App {
 
         System.out.println("Tax rate: " + Product.taxRate);
 
+        System.out.println("Price with tax: $" + product.calculatePriceWithTax());
+
     }
 }

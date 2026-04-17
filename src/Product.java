@@ -15,9 +15,15 @@ public class Product {
         return stock > 0;
     }
 
+    public double calculatePriceWithTax() {
+        return price * (1 + taxRate);
+    }
+
     public void displayInfo() {
         System.out.println("Product name: " + name);
         System.out.println("Price: $" + price);
         System.out.println("Stock: " + stock);
     }
+
+    
 }
